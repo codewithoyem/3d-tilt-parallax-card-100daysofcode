@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>3D Tilt Parallax Card</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="grid">
+    <!-- Duplicate .card to showcase multiple items -->
+    <article class="card" data-tilt>
+      <div class="glare"></div>
+      <img class="card-img" src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?q=80&w=1200&auto=format&fit=crop" alt="Headphones">
+      <div class="card-body">
+        <h2 class="card-title">Pro Wireless Headphones</h2>
+        <p class="card-sub">Crystal clear, low latency, 40h battery.</p>
+        <button class="btn">Buy Now</button>
+      </div>
+    </article>
+
+    <article class="card" data-tilt>
+      <div class="glare"></div>
+      <img class="card-img" src="https://images.unsplash.com/photo-1517423440428-a5a00ad493e8?q=80&w=1200&auto=format&fit=crop" alt="Gamepad">
+      <div class="card-body">
+        <h2 class="card-title">Elite Gamepad</h2>
+        <p class="card-sub">Hall-effect sticks, adaptive triggers.</p>
+        <button class="btn">Learn More</button>
+      </div>
+    </article>
+
+    <article class="card" data-tilt>
+      <div class="glare"></div>
+      <img class="card-img" src="https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1200&auto=format&fit=crop" alt="VR Headset">
+      <div class="card-body">
+        <h2 class="card-title">XR Headset</h2>
+        <p class="card-sub">Sub-1ms passthrough, 120Hz panels.</p>
+        <button class="btn">Preorder</button>
+      </div>
+    </article>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
